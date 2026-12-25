@@ -1,4 +1,4 @@
-// Problem: CApple Division
+// Problem: Apple Division
 // Link: https://cses.fi/problemset/task/1623
 // Author: SegFaultSniper
 // Status: Solved
